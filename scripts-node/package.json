@@ -1,0 +1,21 @@
+{
+  "name": "scripts",
+  "version": "0.0.1",
+  "description": "",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/simshadows/utility-scripting"
+  },
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "tsx": "tsc --noEmit && tsx",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@types/node": "^25.3.0",
+    "csv-parse": "^6.1.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
