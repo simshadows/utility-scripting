@@ -5,6 +5,10 @@
 
 export const PLACEHOLDER = "TODO_THE_DEVELOPER_MUST_EDIT_THIS";
 
+export function isWindows(): boolean {
+    return process.platform === "win32";
+}
+
 export function mustReadStr(s: unknown): string {
     if (typeof s !== "string") {
         throw new Error("TODO write error description");

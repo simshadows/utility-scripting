@@ -13,8 +13,11 @@
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
+    "@types/lodash.debounce": "^4.0.9",
     "@types/node": "^25.3.0",
+    "chokidar": "^5.0.0",
     "csv-parse": "^6.1.0",
+    "lodash.debounce": "^4.0.8",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"
   }
